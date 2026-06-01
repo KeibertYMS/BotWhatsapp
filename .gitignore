@@ -3,3 +3,4 @@ node_modules/
 bot_database.db
 qr.png
 .env
+.wwebjs_cache/
