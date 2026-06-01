@@ -1,0 +1,5 @@
+node_modules/
+.wwebjs_auth/
+bot_database.db
+qr.png
+.env
